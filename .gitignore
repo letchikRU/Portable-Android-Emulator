@@ -1,0 +1,24 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / build
+build/
+dist/
+*.spec
+
+# Keep our manual release folder if explicitly needed (remove the '/' if you want to track it)
+# By default, I'll NOT ignore 'Release/' because the user wants to keep the .exe for GitHub.
+
+# Virtual environment
+.venv/
+venv/
+env/
+ENV/
+
+# Local configuration
+.vscode/
+.idea/
+*.log
+Uninstall.bat
